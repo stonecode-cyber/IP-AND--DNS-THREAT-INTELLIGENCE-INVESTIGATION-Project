@@ -55,7 +55,7 @@ The objective was to understand how SOC analysts enrich alerts, identify suspici
 
 See the detailed practical investigation, screenshots and findings:
 
-DNS-IP-Threat-Intelligence-Walkthrough.md
+[DNS-IP-Threat-Intelligence-Walkthrough.md](https://github.com/stonecode-cyber/IP-AND--DNS-THREAT-INTELLIGENCE-INVESTIGATION-Project/blob/main/DNS-IP-Threat-Intelligence-Walkthrough.md)
 
 ### 5. Conclusion
 
